@@ -67,6 +67,10 @@ export interface InitiateCallback {
     'diversion'?: Diversion;
     'stirShaken'?: StirShaken;
     /**
+     * The STIR/SHAKEN `Identity` header value for the inbound call, including its `info`, `alg` and `ppt` parameters. Only present when the [Inbound Transit Identity Header Service](https://www.bandwidth.com/support/en/articles/12823012-stir-shaken-transit-identity-header-services) is turned on for the Location of the called telephone number and the call was signed by the originating carrier. If the call has more than one `Identity` header, only the first is included.
+     */
+    'identity'?: string | null;
+    /**
      * The value of the `User-To-User` header to send within the initial `INVITE`. Must include the encoding parameter as specified in RFC 7433. Only `base64`, `jwt` and `hex` encoding are currently allowed. This value, including the encoding specifier, may not exceed 256 characters.
      */
     'uui'?: string;
