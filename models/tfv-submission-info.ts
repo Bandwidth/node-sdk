@@ -37,7 +37,7 @@ export interface TfvSubmissionInfo {
      */
     'messageVolume'?: number;
     /**
-     * The category of the use case.
+     * The category of the use case. Must be a single value that exactly matches one of the values returned by `GET /tollFreeVerification/useCases`. Starting February 2, 2027, requests with a value that is not on that list will be rejected.
      */
     'useCase'?: string;
     /**
@@ -58,11 +58,11 @@ export interface TfvSubmissionInfo {
      */
     'isvReseller'?: string | null;
     /**
-     * The Toll-Free Verification request privacy policy URL.
+     * The Toll-Free Verification request privacy policy URL. This field will become required in February 2027.
      */
     'privacyPolicyUrl'?: string;
     /**
-     * The Toll-Free Verification request terms and conditions policy URL.
+     * The Toll-Free Verification request terms and conditions policy URL. This field will become required in February 2027.
      */
     'termsAndConditionsUrl'?: string;
     /**
