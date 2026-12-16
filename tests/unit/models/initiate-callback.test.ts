@@ -18,6 +18,7 @@ describe('InitiateCallback', () => {
             startTime: 'test-startTime',
             diversion: {} as unknown as Diversion,
             stirShaken: {} as unknown as StirShaken,
+            identity: 'test-identity',
             uui: 'test-uui',
             sipCallId: 'test-sipCallId',
             sipHeaders: { 'test-header': 'test-value' },
@@ -35,6 +36,7 @@ describe('InitiateCallback', () => {
         expect(fixture.startTime).toBe('test-startTime');
         expect(fixture.diversion).toBeDefined();
         expect(fixture.stirShaken).toBeDefined();
+        expect(fixture.identity).toBe('test-identity');
         expect(fixture.uui).toBe('test-uui');
         expect(fixture.sipCallId).toBe('test-sipCallId');
         expect(fixture.sipHeaders).toEqual({ 'test-header': 'test-value' });
