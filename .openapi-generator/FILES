@@ -71,7 +71,7 @@ docs/CreateSyncLookupResponse.md
 docs/CreateSyncLookupResponseData.md
 docs/CreateWebRtcConnectionRequest.md
 docs/DeactivationEventEnum.md
-docs/DecisionSource.md
+docs/DecisionSourceEnum.md
 docs/Device.md
 docs/DeviceStatusEnum.md
 docs/DisconnectCallback.md
@@ -196,7 +196,7 @@ docs/StatusCallback.md
 docs/StatusCallbackMessage.md
 docs/StatusCallbackTypeEnum.md
 docs/StirShaken.md
-docs/SubmissionStatus.md
+docs/SubmissionStatusEnum.md
 docs/SyncLookupRequest.md
 docs/TelephoneNumber.md
 docs/TfvBasicAuthentication.md
@@ -221,7 +221,7 @@ docs/UpdateConference.md
 docs/UpdateConferenceMember.md
 docs/VerificationDenialWebhook.md
 docs/VerificationRequest.md
-docs/VerificationStatus.md
+docs/VerificationStatusEnum.md
 docs/VerificationUpdateRequest.md
 docs/VerificationWebhook.md
 docs/VerifyCodeRequest.md
@@ -289,7 +289,7 @@ models/create-sync-lookup-response-data.ts
 models/create-sync-lookup-response.ts
 models/create-web-rtc-connection-request.ts
 models/deactivation-event-enum.ts
-models/decision-source.ts
+models/decision-source-enum.ts
 models/device-status-enum.ts
 models/device.ts
 models/disconnect-callback.ts
@@ -407,7 +407,7 @@ models/status-callback-message.ts
 models/status-callback-type-enum.ts
 models/status-callback.ts
 models/stir-shaken.ts
-models/submission-status.ts
+models/submission-status-enum.ts
 models/sync-lookup-request.ts
 models/telephone-number.ts
 models/tfv-basic-authentication.ts
@@ -430,7 +430,7 @@ models/update-conference-member.ts
 models/update-conference.ts
 models/verification-denial-webhook.ts
 models/verification-request.ts
-models/verification-status.ts
+models/verification-status-enum.ts
 models/verification-update-request.ts
 models/verification-webhook.ts
 models/verify-code-request.ts

@@ -18,13 +18,13 @@
 import type { AdditionalDenialReason } from './additional-denial-reason';
 // May contain unused imports in some cases
 // @ts-ignore
-import type { DecisionSource } from './decision-source';
+import type { DecisionSourceEnum } from './decision-source-enum';
 // May contain unused imports in some cases
 // @ts-ignore
-import type { SubmissionStatus } from './submission-status';
+import type { SubmissionStatusEnum } from './submission-status-enum';
 // May contain unused imports in some cases
 // @ts-ignore
-import type { VerificationStatus } from './verification-status';
+import type { VerificationStatusEnum } from './verification-status-enum';
 
 export interface VerificationDenialWebhook {
     /**
@@ -60,9 +60,9 @@ export interface VerificationDenialWebhook {
      */
     'resubmitAllowed'?: boolean;
     'status'?: string;
-    'decisionSource'?: DecisionSource | null;
-    'verificationStatus'?: VerificationStatus | null;
-    'submissionStatus'?: SubmissionStatus | null;
+    'decisionSource'?: DecisionSourceEnum | null;
+    'verificationStatus'?: VerificationStatusEnum | null;
+    'submissionStatus'?: SubmissionStatusEnum | null;
     /**
      * Whether a Toll-Free Verification is blocked. This attribute will only be defined when the number is blocked.
      */

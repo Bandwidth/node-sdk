@@ -18,10 +18,10 @@
 import type { AdditionalDenialReason } from './additional-denial-reason';
 // May contain unused imports in some cases
 // @ts-ignore
-import type { DecisionSource } from './decision-source';
+import type { DecisionSourceEnum } from './decision-source-enum';
 // May contain unused imports in some cases
 // @ts-ignore
-import type { SubmissionStatus } from './submission-status';
+import type { SubmissionStatusEnum } from './submission-status-enum';
 // May contain unused imports in some cases
 // @ts-ignore
 import type { TfvStatusEnum } from './tfv-status-enum';
@@ -30,7 +30,7 @@ import type { TfvStatusEnum } from './tfv-status-enum';
 import type { TfvSubmissionInfo } from './tfv-submission-info';
 // May contain unused imports in some cases
 // @ts-ignore
-import type { VerificationStatus } from './verification-status';
+import type { VerificationStatusEnum } from './verification-status-enum';
 
 export interface TfvStatus {
     /**
@@ -62,9 +62,9 @@ export interface TfvStatus {
      * Whether a Toll-Free Verification request qualifies for resubmission via PUT.
      */
     'resubmitAllowed'?: boolean;
-    'decisionSource'?: DecisionSource | null;
-    'verificationStatus'?: VerificationStatus | null;
-    'submissionStatus'?: SubmissionStatus | null;
+    'decisionSource'?: DecisionSourceEnum | null;
+    'verificationStatus'?: VerificationStatusEnum | null;
+    'submissionStatus'?: SubmissionStatusEnum | null;
     /**
      * Date and time the verification request was created.
      */
