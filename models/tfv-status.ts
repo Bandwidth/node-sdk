@@ -18,10 +18,19 @@
 import type { AdditionalDenialReason } from './additional-denial-reason';
 // May contain unused imports in some cases
 // @ts-ignore
+import type { DecisionSourceEnum } from './decision-source-enum';
+// May contain unused imports in some cases
+// @ts-ignore
+import type { SubmissionStatusEnum } from './submission-status-enum';
+// May contain unused imports in some cases
+// @ts-ignore
 import type { TfvStatusEnum } from './tfv-status-enum';
 // May contain unused imports in some cases
 // @ts-ignore
 import type { TfvSubmissionInfo } from './tfv-submission-info';
+// May contain unused imports in some cases
+// @ts-ignore
+import type { VerificationStatusEnum } from './verification-status-enum';
 
 export interface TfvStatus {
     /**
@@ -42,6 +51,10 @@ export interface TfvStatus {
      */
     'denialStatusCode'?: number | null;
     /**
+     * Code for the denial reason, as a string.  - Codes from Bandwidth\'s review have a `TF-` prefix (for example, `TF-4001`). - Codes from Bandwidth\'s third-party verification partner have no prefix (for example, `4001` or `1101`).  The numeric part matches the integer denial code returned alongside it.  For a list of rejection codes and what they mean, see [Bandwidth Toll-Free Vetting Rejection Reasons](https://www.bandwidth.com/support/en/articles/18182873-bandwidth-toll-free-vetting-rejection-reasons).  **This field will be present starting February 2, 2027.**
+     */
+    'rejectionCode'?: string | null;
+    /**
      * An optional list of denial reasons in addition to declineReasonDescription when multiple reasons apply.
      */
     'additionalDenialReasons'?: Array<AdditionalDenialReason> | null;
@@ -49,6 +62,9 @@ export interface TfvStatus {
      * Whether a Toll-Free Verification request qualifies for resubmission via PUT.
      */
     'resubmitAllowed'?: boolean;
+    'decisionSource'?: DecisionSourceEnum | null;
+    'verificationStatus'?: VerificationStatusEnum | null;
+    'submissionStatus'?: SubmissionStatusEnum | null;
     /**
      * Date and time the verification request was created.
      */

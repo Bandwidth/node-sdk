@@ -27,5 +27,9 @@ export interface AdditionalDenialReason {
      * Whether a Toll-Free Verification request qualifies for resubmission via PUT.
      */
     'resubmitAllowed': boolean;
+    /**
+     * Code for the denial reason, as a string.  - Codes from Bandwidth\'s review have a `TF-` prefix (for example, `TF-4001`). - Codes from Bandwidth\'s third-party verification partner have no prefix (for example, `4001` or `1101`).  The numeric part matches the integer denial code returned alongside it.  For a list of rejection codes and what they mean, see [Bandwidth Toll-Free Vetting Rejection Reasons](https://www.bandwidth.com/support/en/articles/18182873-bandwidth-toll-free-vetting-rejection-reasons).  **This field will be present starting February 2, 2027.**
+     */
+    'rejectionCode'?: string | null;
 }
 
