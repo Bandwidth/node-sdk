@@ -14,10 +14,14 @@
 
 
 
+/**
+ * The status reported by the webhook.  `BW_VETTING_SUCCESS` means the verification submission has passed Bandwidth\'s vetting. **This value will be sent starting February 2, 2027.**
+ */
 
 export const TfvCallbackStatusEnum = {
     Verified: 'VERIFIED',
     Unverified: 'UNVERIFIED',
+    BwVettingSuccess: 'BW_VETTING_SUCCESS',
 } as const;
 
 export type TfvCallbackStatusEnum = typeof TfvCallbackStatusEnum[keyof typeof TfvCallbackStatusEnum];

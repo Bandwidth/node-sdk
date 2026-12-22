@@ -14,11 +14,15 @@
 
 
 
+/**
+ * The status of the toll-free verification.  `BW_VETTING_SUCCESS` means the verification submission has passed Bandwidth\'s vetting. **This value will be returned starting February 2, 2027.**
+ */
 
 export const TfvStatusEnum = {
     Verified: 'VERIFIED',
     Unverified: 'UNVERIFIED',
     Pending: 'PENDING',
+    BwVettingSuccess: 'BW_VETTING_SUCCESS',
 } as const;
 
 export type TfvStatusEnum = typeof TfvStatusEnum[keyof typeof TfvStatusEnum];
