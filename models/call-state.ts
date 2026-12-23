@@ -15,6 +15,9 @@
 
 // May contain unused imports in some cases
 // @ts-ignore
+import type { AttestationLevelEnum } from './attestation-level-enum';
+// May contain unused imports in some cases
+// @ts-ignore
 import type { CallDirectionEnum } from './call-direction-enum';
 
 export interface CallState {
@@ -52,7 +55,11 @@ export interface CallState {
      */
     'stirShaken'?: { [key: string]: string; } | null;
     /**
-     * The value of the `Identity` header from the inbound invite request. Only present for inbound calls and if the account is configured to forward this header.
+     * The `requestedAttestationLevel` provided in the Create Call request or the [`<Transfer>`](/docs/voice/bxml/transfer) verb that created this call, if any. This is the level you requested, which can differ from the level the call is ultimately signed with.
+     */
+    'requestedAttestationLevel'?: AttestationLevelEnum | null;
+    /**
+     * The `Identity` header value associated with the call. For inbound calls, this is the value of the `Identity` header from the inbound invite request, present only if the account is configured to forward this header. For outbound calls, this is the `identity` value provided in the Create Call request or the [`<Transfer>`](/docs/voice/bxml/transfer) verb that created this call, if any.
      */
     'identity'?: string | null;
     /**

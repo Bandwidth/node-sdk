@@ -4,9 +4,11 @@ describe('TfvCallbackStatusEnum', () => {
     test('should define the expected values', () => {
         expect(TfvCallbackStatusEnum.Verified).toBe('VERIFIED');
         expect(TfvCallbackStatusEnum.Unverified).toBe('UNVERIFIED');
+        expect(TfvCallbackStatusEnum.BwVettingSuccess).toBe('BW_VETTING_SUCCESS');
         expect(Object.values(TfvCallbackStatusEnum)).toEqual([
             'VERIFIED',
-            'UNVERIFIED'
+            'UNVERIFIED',
+            'BW_VETTING_SUCCESS'
         ]);
     });
 });

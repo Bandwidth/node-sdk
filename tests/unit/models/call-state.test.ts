@@ -1,3 +1,4 @@
+import { AttestationLevelEnum } from '../../../models/attestation-level-enum';
 import { CallState } from '../../../models/call-state';
 import { CallDirectionEnum } from '../../../models/call-direction-enum';
 
@@ -13,6 +14,7 @@ describe('CallState', () => {
             direction: CallDirectionEnum.Inbound,
             state: 'test-state',
             stirShaken: {},
+            requestedAttestationLevel: AttestationLevelEnum.A,
             identity: 'test-identity',
             enqueuedTime: 'test-enqueuedTime',
             startTime: 'test-startTime',
@@ -33,6 +35,7 @@ describe('CallState', () => {
         expect(fixture.direction).toBe(CallDirectionEnum.Inbound);
         expect(fixture.state).toBe('test-state');
         expect(fixture.stirShaken).toEqual({});
+        expect(fixture.requestedAttestationLevel).toBe(AttestationLevelEnum.A);
         expect(fixture.identity).toBe('test-identity');
         expect(fixture.enqueuedTime).toBe('test-enqueuedTime');
         expect(fixture.startTime).toBe('test-startTime');
