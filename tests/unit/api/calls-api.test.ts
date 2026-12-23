@@ -100,6 +100,7 @@ describe('CallsApi', () => {
             expect(data.direction).toBeOneOf(Object.values(CallDirectionEnum));
             expect(data.state).toBeString();
             expect(data.stirShaken).toBeObject();
+            expect(data.requestedAttestationLevel).toBeOneOf(Object.values(AttestationLevelEnum));
             expect(data.identity).toBeString();
             expect(data.enqueuedTime).toBeDateString();
             expect(data.startTime).toBeDateString();
@@ -127,6 +128,7 @@ describe('CallsApi', () => {
             expect(data[0].direction).toBeOneOf(Object.values(CallDirectionEnum));
             expect(data[0].state).toBeString();
             expect(data[0].stirShaken).toBeObject();
+            expect(data[0].requestedAttestationLevel).toBeOneOf(Object.values(AttestationLevelEnum));
             expect(data[0].identity).toBeString();
             expect(data[0].enqueuedTime).toBeDateString();
             expect(data[0].startTime).toBeDateString();
